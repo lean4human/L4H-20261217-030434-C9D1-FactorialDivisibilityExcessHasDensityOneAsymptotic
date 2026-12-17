@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-030434-C9D1-FactorialDivisibilityExcessHasDensityOneAsymptotic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c006835b4dd848024729ea4138d7af9ced3ab7538bff51bedfe0fa222d394751",
+      "source": {
+        "revision": "2fa16879f166917b2e14554e5f6c86c520307ef2",
+        "path": "README.md",
+        "sha256": "9c1ce2e55ef6319b7b3e552577f2bf2100792545f363cfae0f51f77d5386169a",
+        "authors": [
+          "Paul Erdős",
+          "Ronald Graham"
+        ],
+        "locator": "Erdős Problems 400, final question beginning “Is it true that there is a constant”; Erdős and Graham (1980), printed p. 77 (PDF p. 73), final paragraph.",
+        "prior_credit": "Erdős and Graham stated the almost-all asymptotic. Eric Li proved a density-one lower bound for each fixed number of factorials. The cited release reports a computer-assisted asymptotic for two factorials and general lower bounds. The release credits Cinna Davis for research direction and OpenAI Codex for proof development and computation."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed $k\\ge 2$, is there a real constant $c_k$ such that for every $\\varepsilon>0$ the following limit holds as the integer $x\\ge 2$ tends to infinity?\n$$\n\\lim_{x\\to\\infty}\n\\frac{\\#\\{n\\in\\mathbb{N}_0 : 1\\le n<x,\\ |g_k(n)-c_k\\log x|\\le\\varepsilon\\log x\\}}\n{x-1}=1.\n$$\nThe same $c_k$ must work for every tolerance $\\varepsilon$. This is the sense in which $g_k(n)=c_k\\log x+o(\\log x)$ for almost all $1\\le n<x$.",
+          "title": "Density-one asymptotic for factorial divisibility excess in Erdős Problem 400",
+          "value": "The question asks whether a single logarithmic coefficient describes the greatest factorial divisibility excess for a set of inputs whose proportion tends to one."
+        },
+        "zh": {
+          "statement": "对每个固定的整数 $k\\ge 2$，是否存在实常数 $c_k$，使得对每个 $\\varepsilon>0$，当整数 $x\\ge 2$ 趋于无穷时，下列极限成立？\n$$\n\\lim_{x\\to\\infty}\n\\frac{\\#\\{n\\in\\mathbb{N}_0 : 1\\le n<x,\\ |g_k(n)-c_k\\log x|\\le\\varepsilon\\log x\\}}\n{x-1}=1.\n$$\n同一个 $c_k$ 必须适用于每个误差容限 $\\varepsilon$。这就是对几乎所有 $1\\le n<x$ 有 $g_k(n)=c_k\\log x+o(\\log x)$ 的含义。",
+          "title": "Erdős 第 400 题中阶乘整除超额的密度一渐近式",
+          "value": "本题询问阶乘整除的最大超额在占比趋于一的输入上是否具有同一个对数主项系数。"
+        }
+      }
+    }
+  }
 }
